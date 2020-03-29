@@ -1,0 +1,49 @@
+# Casos de Realiza Pedido – Visão Encomendador
+<p>Identificador: UC003</p>
+<p>Nome: Realiza Pedido</p>
+<p>Atores: Encomendador (cliente ou atendente) (principais)</p>
+<p>Sumário: Permitir aos encomendadores realizar um pedido na plataforma Pizza Express</p>
+<p>Complexidade: Alta</p>
+<p>Regras de Negócio: RN1 e RN2</p>
+<p>Pré-condições: O encomendador é identificado e autenticado no sistema com sucesso</p>
+<p>Pós-condição: Informação do pedido armazenado, valor total a pagar calculado e status do pedido alterado</p>
+<p>Pontos de Inclusão: Busca Produto e Localiza Franquia</p>
+<p>Pontos de Extensão: Manutenção de Cliente</p>
+
+## Fluxo Principal
+Ações do Ator | Ações do Sistema
+:------------- | :------
+1.Encomendador informa seu login e senha de acesso, e solicita o acesso | 2.Sistema busca a autenticação de login e senha por cadastro anterior <p>3.Sistema exibe a informação de acesso autorizado e de saudação ao cliente</p>
+4.Encomendador clica no menu de pedidos para a escolha dos produtos <p>5.Encomendador seleciona os produtos para o pedido</p> | 6.Sistema valida e armazena os pedidos <p>7.Sistema exibe os produtos selecionados e solicita a forma de pagamento do pedido</p>
+8.Encomendador informa como deseja pagar pelo pedido | 9.Sistema valida e armazena a forma de pagamento <p>10.Sistema exibe o endereço para entrega que está armazenado no cadastro, e solicita a confirmação</p>
+11.Encomendador confirma o endereço para entrega previamente cadastrado | 12.Sistema armazena a confirmação do endereço <p>13.Sistema muda o status do pedido para ‘Aprovado’</p> <p>14.Sistema envia o recibo (nota fiscal) do pedido por e-mail</p> <p>15.Sistema exibe mensagem de agradecimento do pedido</p>
+
+## Fluxos alternativos:
+### Fluxo Alternativo – Passo 2 – Login (e-mail) ou senha não encontrado ou não correspondem ao cadastrado
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| | 2.Sistema informa que o login ou a senha não foi encontrado ou não confere com o que está cadastrado na base <p>3.Sistema pede para o encomendador inserir novamente o login e a senha ou clicar em ‘Esqueci minha senha’</p>
+
+### Fluxo Alternativo -Passo 6 - Produto não selecionado
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| | 6.Sistema informa que não há produtos selecionados <p>7.Sistema informa que ao menos um produto deve ser selecionado</p> <p>8.Sistema continua no passo 5</p>
+
+### Fluxo Alternativo -Passo 9 - Forma de pagamento não selecionado
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| | 9.Sistema informa que não há forma de pagamento selecionado <p>10.Sistema informa que uma forma de pagamento deve ser selecionada</p> <p>11.Sistema continua no passo 8</p>
+
+### Fluxo Alternativo -Passo 11 - Endereço de entrega não confere
+Ações do Ator | Ações do Sistema
+:------------- | :------
+11.Encomendador não confirma o endereço informado | 12.Sistema exibe um campo para alterar o endereço de entrega
+13.Encomendador insere o endereço correto | 14.Sistema valida e armazena o novo endereço <p>15.Sistema atualiza o cadastro do encomendador com o novo endereço informado</p> <p>16.Sistema continua no passo 13</p>
+
+### Fluxo Alternativo - Passo 14 – Recibo (nota fiscal) não entregue
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| | 14.Sistema informa que o recibo (nota fiscal) por e-mail não pode ser entregue <p>15.Sistema informa o recibo (nota fiscal) na própria tela do dispositivo</p> <p>16.Sistema continua no passo 15</p>
+
+## Esboço processo Realiza Pedido
+![Esboço processo Realiza Pedido](img/IMG_2967.png)
