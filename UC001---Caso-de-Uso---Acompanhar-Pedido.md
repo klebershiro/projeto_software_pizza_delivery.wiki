@@ -2,7 +2,7 @@
 <p><strong>Identificador</strong>: UC001</p>
 <p><strong>Nome</strong>: Acompanhar Pedido</p>
 <p><strong>Atores</strong>: Encomendador (Principal)</p>
-<p><strong>Sumário</strong>: Permitir ao cliente acompanhar o pedido realizado na plataforma Pizza Express</p>
+<p><strong>Sumário</strong>: Permitir o ator acompanhar o pedido realizado na plataforma Pizza Express</p>
 <p><strong>Complexidade</strong>: Baixa</p>
 <p><strong>Regras de Negócio</strong>: </p>
 <p><strong>Pré-condições</strong>: O encomendador é identificado e autenticado no sistema com sucesso e o pedido deve estar cadastrado na base de dados.</p>
