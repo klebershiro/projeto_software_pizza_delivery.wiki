@@ -44,6 +44,3 @@ Ações do Ator | Ações do Sistema
 Ações do Ator | Ações do Sistema
 :------------- | :------
 | | 14.Sistema informa que o recibo (nota fiscal) por e-mail não pode ser entregue <p>15.Sistema informa o recibo (nota fiscal) na própria tela do dispositivo</p> <p>16.Sistema continua no passo 15</p>
-
-## Esboço processo Realiza Pedido
-![Esboço processo Realiza Pedido](img/IMG_2967.png)
