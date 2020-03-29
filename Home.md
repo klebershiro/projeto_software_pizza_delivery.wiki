@@ -1,1 +1,3 @@
-Welcome to the projeto_software_pizza_delivery wiki!
+Bem vindo ao Projeto Pizza Delivery!
+
+Escolha a página no menu ao lado
