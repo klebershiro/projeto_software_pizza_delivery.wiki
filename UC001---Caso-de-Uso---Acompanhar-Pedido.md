@@ -20,9 +20,9 @@ Ações do Ator | Ações do Sistema
 ### Fluxo Alternativo – Passo 2 – Login (e-mail) ou senha não encontrado ou não correspondem ao cadastrado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| | 2.Sistema informa que o login ou a senha não foi encontrado ou não confere com o que está cadastrado na base <p>3.Sistema pede para o encomendador inserir novamente o login e a senha ou clicar em ‘Esqueci minha senha’</p>
+| | 1. Sistema informa que o login ou a senha não foi encontrado ou não confere com o que está cadastrado na base <p>2. Sistema pede para o encomendador inserir novamente o login e a senha ou clicar em ‘Esqueci minha senha’</p>
 
 ### Fluxo Alternativo - Passo 6 - Pedido não encontrado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| | 6.Sistema informa que não há pedido com o identificador informado <p>7.Sistema volta para o menu principal</p>
+| | 1. Sistema informa que não há pedido com o identificador informado <p>2. Sistema volta para o menu principal</p>
