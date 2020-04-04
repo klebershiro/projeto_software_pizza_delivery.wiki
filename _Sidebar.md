@@ -5,4 +5,4 @@
   * [Buscar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/UC002-Caso-de-Uso-Buscar-Pedido)
   * [Realizar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Caso-de-Uso---Realiza-Pedido)
 * [Modelo de Classes](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Modelo-de-Classes)
-* [Diagramas de Classe]  (https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagramas%20de%20Classe.pdf)
+* [Diagramas de Classe] (https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagramas%20de%20Classe.pdf)
