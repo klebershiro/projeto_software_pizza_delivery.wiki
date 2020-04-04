@@ -4,3 +4,4 @@
   * [Acompanhar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/UC001---Caso-de-Uso---Acompanhar-Pedido)
   * [Buscar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/UC002-Caso-de-Uso-Buscar-Pedido)
   * [Realizar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Caso-de-Uso---Realiza-Pedido)
+* [Modelo de Classes] (https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Diagrama-de-Classes)
