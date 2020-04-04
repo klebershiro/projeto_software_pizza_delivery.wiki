@@ -5,3 +5,6 @@ Descrição: classe relacionada às franquias da Pizza Express, no qual irão re
 Atributo | Classe | Domínio | Descricao
 :------------- | :------ | :------ | :------
 id | Determinante | Numérico | número único de identificação da franquia
+Endereço | Simples | Texto | Logradouro da franquia
+Tel | Simples | Multivalorado | Telefone de contato da franquia
+E-mail | Simples | Texto | E-mail da franquia para contato
