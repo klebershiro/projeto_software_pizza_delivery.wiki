@@ -48,4 +48,4 @@ Hora | Simples | Data e hora | Data e hora registrado na finalização do pedido
 ValorTotal | Simples | Numérico | Valor total do pedido a ser pago pelo cliente
 enderecoEntrega | Simples | Texto | Logradouro de entrega do pedido
 quantidadeProduto | Simples | Numérico | Quantidade de produtos no pedido
-Produto | Simples | Texto | Lista dos produtos adicionados no pedido
+Itens | Simples | Produto | Lista dos produtos adicionados no pedido
