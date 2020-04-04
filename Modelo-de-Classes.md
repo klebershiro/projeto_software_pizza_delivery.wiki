@@ -45,7 +45,7 @@ Atributo | Classe | Domínio | Descrição
 :------------- | :------ | :------ | :------
 codPedido | Determinante | Numérico | Número que identifica o pedido
 Hora | Simples | Data e hora | Data e hora registrado na finalização do pedido
-Valor | Simples | Numérico | Valor total do pedido a ser pago pelo cliente
+ValorTotal | Simples | Numérico | Valor total do pedido a ser pago pelo cliente
 enderecoEntrega | Simples | Texto | Logradouro de entrega do pedido
 quantidadeProduto | Simples | Numérico | Quantidade de produtos no pedido
 Itens | Simples | Texto | Lista dos produtos adicionados no pedido
