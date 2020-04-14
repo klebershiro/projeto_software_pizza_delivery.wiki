@@ -12,9 +12,9 @@
 
 ## Fluxo Principal
 Ações do Ator | Ações do Sistema
-:------------- | :------
-1.Encomendador informa seu login e senha de acesso, e solicita o acesso | 2.Sistema busca a autenticação de login e senha por cadastro anterior <p>3.Sistema exibe a informação de acesso autorizado e de saudação ao cliente</p>
-4.Encomendador clica no menu de acompanhar pedido <p>5.Encomendador preenche o campo com o identificador de seu pedido</p> | 6.Sistema faz uso do caso de uso Buscar Pedido (UC002)<p>7.Sistema exibe na tela as informações disponibilizadas pelo caso de uso Buscar Pedido (UC002)</p>
+:------------- | :-------------
+1.Encomendador informa seu login e senha de acesso, e solicita o acesso | <p> 2. Sistema busca a autenticação de login e senha por cadastro anterior</p> <p> 3. Sistema exibe a informação de acesso autorizado e de saudação ao cliente </p><p>4. Sistema exibe menu de opções para o Encomendador. Neste caso o Encomendador sempre selecionará <strong>Acompanhar Pedido</strong> </p> <p> 5. Sistema exibe campo para que o Encomendador digite o identificador do pedido </p> | 
+6.Encomendador digita o identificador de um pedido| <p> 7. Caso de Uso UC002: Buscar Pedido<p>8. Sistema exibe na tela as informações do pedido</p><p> 9. Caso de uso termina com sucesso </p> 
 
 ## Fluxos alternativos:
 ### Fluxo Alternativo – Passo 2 – Login (e-mail) ou senha não encontrado ou não correspondem ao cadastrado
