@@ -6,17 +6,14 @@
 <p>Complexidade: Alta</p>
 <p>Regras de Negócio: RN1 e RN2</p>
 <p>Pré-condições: O encomendador é identificado e autenticado no sistema com sucesso</p>
-<p>Pós-condição: Informação do pedido armazenado, valor total a pagar calculado e status do pedido alterado</p>
+<p>Pós-condição: Informação do pedido armazenado, valor total a pagar calculado, status do pedido alterado e número de pedido gerado</p>
 <p>Pontos de Inclusão: Busca Produto e Localiza Franquia</p>
 <p>Pontos de Extensão: Manutenção de Cliente</p>
 
 ## Fluxo Principal
 Ações do Ator | Ações do Sistema
 :------------- | :------
-1.Encomendador informa seu login e senha de acesso, e solicita o acesso | 2.Sistema busca a autenticação de login e senha por cadastro anterior <p>3.Sistema exibe a informação de acesso autorizado e de saudação ao cliente</p>
-4.Encomendador clica no menu de pedidos para a escolha dos produtos <p>5.Encomendador seleciona os produtos para o pedido</p> | 6.Sistema valida e armazena os pedidos <p>7.Sistema exibe os produtos selecionados e solicita a forma de pagamento do pedido</p>
-8.Encomendador informa como deseja pagar pelo pedido | 9.Sistema valida e armazena a forma de pagamento <p>10.Sistema exibe o endereço para entrega que está armazenado no cadastro, e solicita a confirmação</p>
-11.Encomendador confirma o endereço para entrega previamente cadastrado | 12.Sistema armazena a confirmação do endereço <p>13.Sistema muda o status do pedido para ‘Aprovado’</p> <p>14.Sistema envia o recibo (nota fiscal) do pedido por e-mail</p> <p>15.Sistema exibe mensagem de agradecimento do pedido</p>
+1.Na tela principal, o Encomendador clica em ´Login´ ou em ´ONLINE STORE´ para iniciar o procedimento de pedidos online. <p>2.Encomendador informa seu CPF para login e digita a senha previamente cadastrados, e solicita o acesso ao sistema.</p> | 3.Sistema busca por CPF a autenticação de login e senha por cadastro anterior.<p> 4.Sistema exibe a informação de acesso autorizado e de saudação ao cliente, e depois de 2 segundos o sistema automaticamente exibe a próxima tela com as principais opções de iteração do usuário. </p> | 5.Encomendador clica na opção ´REALIZAR PEDIDOS´ para a escolha dos produtos. <p> 6.Encomendador seleciona os produtos para o pedido clicando nos ícones ´carrinho´ ao lado de cada sabor da pizza. </p> <p>7.Encomendador confirma os sabores clicando na seta ´->´. </p> | 8.Sistema valida e armazena os pedidos. <p> 9.Sistema exibe os produtos selecionados, informa o valor total da compra e solicita a escolha da forma de pagamento do pedido (cartão ou dinheiro). </p> | 10.Encomendador informa como deseja pagar pelo pedido e confirma clicando na seta ´->´. | 11.Sistema valida e armazena a forma de pagamento. <p> 12.Sistema exibe o endereço para entrega que está armazenado no cadastro, e solicita a confirmação. </p> | 13.Encomendador confirma o endereço para entrega previamente cadastrado (dados de rua, número, bairro, cep e cidade) clicando na seta ´->´. | 14.Sistema armazena a confirmação do endereço. <p>15.Sistema muda o status do pedido para ‘Aprovado’.</p> <p>16.Sistema envia o recibo (nota fiscal) do pedido por e-mail.</p> <p>17.Sistema gera um id único para o número de pedido</p> <p>18.Sistema exibe mensagem de agradecimento do pedido.</p>
 
 ## Fluxos alternativos:
 ### Fluxo Alternativo – Passo 2 – Login (e-mail) ou senha não encontrado ou não correspondem ao cadastrado
