@@ -21,7 +21,27 @@ Ações do Ator | Ações do Sistema
 
 
 ## Fluxos alternativos:
-### Fluxo Alternativo – Passo 2 – Pedido não encontrado
+### Fluxo Alternativo – Passo 3 – Login (CPF) ou senha não encontrado ou não correspondem ao cadastrado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| | 1. Sistema informa que não há pedido com o identificador informado <p>2. Sistema volta para o menu principal</p>
+| <p></p>| 3. Sistema informa que o CPF de  login ou a senha não foi encontrado ou não confere com o que está cadastrado na base. <p>4. Sistema pede para o encomendador inserir novamente o CPF para login e a senha ou clicar em `Esqueci minha senha`.</p>
+
+### Fluxo Alternativo – Passo 8 – Número do pedido não encontrado ou não correspondem ao cadastrado
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| <p></p>| 8. Sistema informa que o número do pedido não confere com o que está cadastrado na base. <p>9. Sistema pede para o encomendador inserir novamente o número do pedido.</p>
+
+### Fluxo Alternativo – Passo 11 – Número do pedido não encontrado ou não correspondem ao cadastrado
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| <p></p>| 11. Sistema informa que não há produtos selecionados ou que não houve alteração dos produtos selecionados. <p>12. Sistema informa que ao menos um produto deve ser alterado.</p> <p>13. Sistema continua no passo 9.</p>
+
+### Fluxo Alternativo – Passo 13 – Forma de pagamento não selecionado
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| <p></p>| 13. Sistema informa que não há forma de pagamento selecionado. <p>14. Sistema informa que uma forma de pagamento deve ser selecionada.</p> <p>15. Sistema continua no passo 12.</p>
+
+### Fluxo Alternativo – Passo 15 – Recibo (nota fiscal) não entregue
+Ações do Ator | Ações do Sistema
+:------------- | :------
+| <p></p>| 15. Sistema informa que o recibo (nota fiscal) por e-mail não pode ser entregue. <p>16. Sistema informa o recibo (nota fiscal) na própria tela do dispositivo.</p> <p>17. Sistema continua no passo 16.</p>
