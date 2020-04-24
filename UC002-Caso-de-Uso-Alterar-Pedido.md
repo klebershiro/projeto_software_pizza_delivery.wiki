@@ -31,15 +31,15 @@ Ações do Ator | Ações do Sistema
 :------------- | :------
 | <p></p>| 8. Sistema informa que o número do pedido não confere com o que está cadastrado na base. <p>9. Sistema pede para o encomendador inserir novamente o número do pedido.</p>
 
-### Fluxo Alternativo – Passo 11 – Número do pedido não encontrado ou não correspondem ao cadastrado
+### Fluxo Alternativo – Passo 11 – Produto não selecionado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| <p></p>| 11. Sistema informa que não há produtos selecionados ou que não houve alteração dos produtos selecionados. <p>12. Sistema informa que ao menos um produto deve ser alterado.</p> <p>13. Sistema continua no passo 9.</p>
+| <p></p>| 11. Sistema informa que não há produtos selecionados ou que não houve alteração dos produtos selecionados.<p>12. Sistema informa que ao menos um produto deve ser alterado.</p><p>13. Sistema continua no passo 9.</p>
 
 ### Fluxo Alternativo – Passo 13 – Forma de pagamento não selecionado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| <p></p>| 13. Sistema informa que não há forma de pagamento selecionado. <p>14. Sistema informa que uma forma de pagamento deve ser selecionada.</p> <p>15. Sistema continua no passo 12.</p>
+| <p></p>| 13. Sistema informa que não há forma de pagamento selecionado. <p>14. Sistema informa que uma forma de pagamento deve ser selecionada.</p><p>15. Sistema continua no passo 12.</p>
 
 ### Fluxo Alternativo – Passo 15 – Recibo (nota fiscal) não entregue
 Ações do Ator | Ações do Sistema
