@@ -1,4 +1,5 @@
 # Casos de Realiza Pedido – Visão Encomendador
+### [Link do arquivo com o Diagrama](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/REVISAOv1.1_realizaPedido_projeto_pizza_express_casoDeUso.pdf)
 <p>Identificador: UC003</p>
 <p>Nome: Realiza Pedido</p>
 <p>Atores: Encomendador (cliente ou atendente) (principais)</p>
