@@ -19,28 +19,28 @@ Ações do Ator | Ações do Sistema
 13.Encomendador confirma o endereço para entrega previamente cadastrado (dados de rua, número, bairro, cep e cidade) clicando na seta ´->´ | 14.Sistema armazena a confirmação do endereço <p>15.Sistema muda o status do pedido para ‘Aprovado’ </p> <p> 16.Sistema envia o recibo (nota fiscal) do pedido por e-mail </p> <p> 17.Sistema gera um id único para o número de pedido</p><p></p> <p> 18.Sistema exibe mensagem de agradecimento do pedido</p>
 
 ## Fluxos alternativos:
-### Fluxo Alternativo – Passo 2 – Login (e-mail) ou senha não encontrado ou não correspondem ao cadastrado
+### Fluxo Alternativo – Passo 3 – Login (CPF) ou senha não encontrado ou não correspondem ao cadastrado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| | 2.Sistema informa que o login ou a senha não foi encontrado ou não confere com o que está cadastrado na base <p>3.Sistema pede para o encomendador inserir novamente o login e a senha ou clicar em ‘Esqueci minha senha’</p>
+| | 3.Sistema informa que o CPF de  login ou a senha não foi encontrado ou não confere com o que está cadastrado na base <p>4.Sistema pede para o encomendador inserir novamente o CPF para login e a senha ou clicar em ‘Esqueci minha senha’</p>
 
-### Fluxo Alternativo -Passo 6 - Produto não selecionado
+### Fluxo Alternativo - Passo 8- Produto não selecionado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| | 6.Sistema informa que não há produtos selecionados <p>7.Sistema informa que ao menos um produto deve ser selecionado</p> <p>8.Sistema continua no passo 5</p>
+| | 8.Sistema informa que não há produtos selecionados <p>9.Sistema informa que ao menos um produto deve ser selecionado</p> <p>10.Sistema continua no passo 6</p>
 
-### Fluxo Alternativo -Passo 9 - Forma de pagamento não selecionado
+### Fluxo Alternativo - Passo 11- Forma de pagamento não selecionado
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| | 9.Sistema informa que não há forma de pagamento selecionado <p>10.Sistema informa que uma forma de pagamento deve ser selecionada</p> <p>11.Sistema continua no passo 8</p>
+| | 11.Sistema informa que não há forma de pagamento selecionado <p>12.Sistema informa que uma forma de pagamento deve ser selecionada</p> <p>13.Sistema continua no passo 10</p>
 
-### Fluxo Alternativo -Passo 11 - Endereço de entrega não confere
+### Fluxo Alternativo -Passo 13- Endereço de entrega não confere
 Ações do Ator | Ações do Sistema
 :------------- | :------
-11.Encomendador não confirma o endereço informado | 12.Sistema exibe um campo para alterar o endereço de entrega
-13.Encomendador insere o endereço correto | 14.Sistema valida e armazena o novo endereço <p>15.Sistema atualiza o cadastro do encomendador com o novo endereço informado</p> <p>16.Sistema continua no passo 13</p>
+13.Encomendador não confirma o endereço informado | 14.Sistema exibe um campo para alterar o endereço de entrega
+15.Encomendador insere o endereço correto | 16.Sistema valida e armazena o novo endereço <p>17.Sistema atualiza o cadastro do Encomendador com o novo endereço informado</p> <p>18.Sistema continua no passo 15.</p>
 
-### Fluxo Alternativo - Passo 14 – Recibo (nota fiscal) não entregue
+### Fluxo Alternativo - Passo 16 – Recibo (nota fiscal) não entregue
 Ações do Ator | Ações do Sistema
 :------------- | :------
-| | 14.Sistema informa que o recibo (nota fiscal) por e-mail não pode ser entregue <p>15.Sistema informa o recibo (nota fiscal) na própria tela do dispositivo</p> <p>16.Sistema continua no passo 15</p>
+| | 16.Sistema informa que o recibo (nota fiscal) por e-mail não pode ser entregue <p>17.Sistema informa o recibo (nota fiscal) na própria tela do dispositivo</p> <p>18.Sistema continua no passo 17</p>
