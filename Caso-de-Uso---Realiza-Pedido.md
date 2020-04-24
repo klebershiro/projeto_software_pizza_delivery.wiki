@@ -13,7 +13,7 @@
 ## Fluxo Principal
 Ações do Ator | Ações do Sistema
 :------------- | :------
-1. Na tela principal, o Encomendador clica em ´Login´ ou em ´ONLINE STORE´ para iniciar o procedimento de pedidos online <p>2. Encomendador informa seu CPF para login e digita a senha previamente cadastrados, e solicita o acesso ao sistema</p> | 3. Sistema busca por CPF a autenticação de login e senha por cadastro anterior <p>4. Sistema exibe a informação de acesso autorizado e de saudação ao cliente, e depois de 2 segundos o sistema automaticamente exibe a próxima tela com as principais opções de iteração do usuário </p> 
+1. Na tela principal, o Encomendador clica em ´Login´ ou em ´ONLINE STORE´ para iniciar o procedimento de pedidos online <p> 2. Encomendador informa seu CPF para login e digita a senha previamente cadastrados, e solicita o acesso ao sistema </p> | 3. Sistema busca por CPF a autenticação de login e senha por cadastro anterior <p>4. Sistema exibe a informação de acesso autorizado e de saudação ao cliente, e depois de 2 segundos o sistema automaticamente exibe a próxima tela com as principais opções de iteração do usuário </p> 
 
 ## Fluxos alternativos:
 ### Fluxo Alternativo – Passo 2 – Login (e-mail) ou senha não encontrado ou não correspondem ao cadastrado
