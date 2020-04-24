@@ -1,4 +1,5 @@
 # Caso de Uso - Acompanhar Pedido – Visão Encomendador
+### [Link do arquivo](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/REVISAOv1.1_acompanhaPedido_projeto_pizza_express_casoDeUso.pdf)
 <p><strong>Identificador</strong>: UC001</p>
 <p><strong>Nome</strong>: Acompanhar Pedido</p>
 <p><strong>Atores</strong>: Encomendador (Principal)</p>
