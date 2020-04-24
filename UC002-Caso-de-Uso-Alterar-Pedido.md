@@ -1,4 +1,4 @@
-# Caso de Uso - Alterarr Pedido – Visão Encomendador
+# Caso de Uso - Alterar Pedido – Visão Encomendador
 ### [Link do arquivo com o Diagrama](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/REVISAOv1.1_alteraPedido_projeto_pizza_express_casoDeUso.pdf)
 <p><strong>Identificador</strong>: UC002</p>
 <p><strong>Nome</strong>: Alterar Pedido</p>
