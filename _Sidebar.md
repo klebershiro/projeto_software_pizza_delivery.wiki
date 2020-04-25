@@ -5,6 +5,6 @@
   * [Alterar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/UC002-Caso-de-Uso-Alterar-Pedido)
   * [Realizar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Caso-de-Uso---Realiza-Pedido)
 * [Modelo de Classes](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Modelo-de-Classes)
-  * [Diagrama de Classes](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagramas%20de%20Classe.pdf)
+  * [Diagrama de Classes](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/REVISAO%20v1_1_Diagramas%20de%20Classe.pdf)
   * [Descrição das Classes](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Descrição-de-Classes)
 * [Template das Telas do Site](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Templates-das-Telas-Site)
