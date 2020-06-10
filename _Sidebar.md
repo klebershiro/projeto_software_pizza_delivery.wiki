@@ -11,3 +11,7 @@
 * [Diagrama de Sequências](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Diagrama-de-Sequ%C3%AAncias)
   * [Alterar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagrama%20de%20Sequencia%20-%20Alterar%20Pedido.pdf)
   * [Acompanhar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagrama%20de%20Sequencia%20-%20Acompanhar%20Pedido.pdf)
+  * [Realizar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagrama%20de%20Sequencia%20-%20UC003%20-%20Realiza%20Pedido.pdf)
+
+
+
