@@ -9,8 +9,8 @@
   * [Descrição das Classes](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Descrição-de-Classes)
 * [Template das Telas do Site](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Templates-das-Telas-Site)
 * [Diagrama de Sequências](https://github.com/klebershiro/projeto_software_pizza_delivery/wiki/Diagrama-de-Sequ%C3%AAncias)
+  * [Acompanhar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/CORRIGIDO%20Diagrama%20Sequencia-UC001-Acompanhar%20Pedido.jpg)
   * [Alterar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagrama%20de%20Sequencia%20-%20Alterar%20Pedido.pdf)
-  * [Acompanhar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagrama%20de%20Sequencia%20-%20Acompanhar%20Pedido.pdf)
   * [Realizar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/Diagrama%20de%20Sequencia%20-%20UC003%20-%20Realiza%20Pedido.pdf)
 
 
