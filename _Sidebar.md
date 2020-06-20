@@ -12,7 +12,7 @@
   * [Acompanhar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/CORRIGIDO%20Diagrama%20Sequencia-UC001-Acompanhar%20Pedido.jpg)
       * [Diagrama Completo]()
   * [Alterar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/CORRIGIDO%20Diagrama%20Sequencia-UC002-Alterar%20Pedido.jpg)
-      * [Diagrama Completo]()
+      * [Diagrama Completo](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/UC002%20Diagrama%20de%20Sequ%C3%AAncia%20Completo%20Alterar%20Pedido.jpg)
   * [Realizar Pedido](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/CORRIGIDO%20-%20Diagrama%20de%20Sequencia%20UC003%20-%20RealizaPedido.pdf)
       * [Diagrama Completo](https://github.com/klebershiro/projeto_software_pizza_delivery/blob/master/UC003%20-%20Diagram%20de%20Sequencia%20completo%20-%20Realiza%20Pedido.pdf)
 
